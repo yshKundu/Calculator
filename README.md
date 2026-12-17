@@ -20,5 +20,5 @@ A simple and elegant calculator application built with **Kotlin**. Perform basic
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/13yashkundu/Calculator.git
+   git clone https://github.com/yshKundu/Calculator.git
    cd Calculator
